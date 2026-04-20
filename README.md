@@ -13,3 +13,15 @@ And that X_∞ + Z_∞ is normally distributed with mean 0 and variance 2/(2-k)
 
 This simulation will verify this result numerically
 
+# Usage
+Enter the code in simulation.jl into the REPL then call (for example):
+```julia
+plots = simulate(10, 0.01, 100000, [1,2,10])
+```
+
+To look at the first plot, enter:
+```julia
+plots[1]
+```
+
+For more information, go into help mode and read the documation for `simulate`.
